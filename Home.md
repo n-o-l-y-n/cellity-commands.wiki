@@ -1,1 +1,1 @@
- 
+ [Go here](https://github.com/n-o-l-y-n/cellity-commands/wiki/Cellity-Commands)

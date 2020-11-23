@@ -2,13 +2,11 @@
 
 ``+about``: About me!
 
-``+version``: Self explanatory. My current version
-
 ``+lu``: Last updated
 
 ``+motd``: cellity's message of the day!
 
-``+credits``: All the people who helped make Notoriety what it is!
+``+credits``: All the people who helped make Cellity what it is!
 
 # Fun
 
@@ -56,7 +54,10 @@
 
 ``+bomb``: Take the risk and light a bomb in front of you! Hope it's a dud...
 
+``+cpufight <weapon>``: Fight against the CPU!
+
 # Moderation
+
 ``+ban <user>``: Bans user.
 
 ``+kick <user>``: Kicks user.
@@ -90,3 +91,5 @@
 ``+roles``: DMs you all the roles in the current server. May conflict with the 2000 character limit.
 
 ``+dm``: DM someone who has DMs on directly with the bot.
+
+``+weather``: Shows weather data in the specified location.
